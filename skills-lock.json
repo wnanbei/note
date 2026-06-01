@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "skills": {
+    "Reading List Manager": {
+      "source": "jmsktm/claude-settings",
+      "sourceType": "github",
+      "skillPath": "skills/reading-list-manager/SKILL.md",
+      "computedHash": "7ff7c6f20a43ba7f7d6fb470d31ba7cb33dca6424c76c27c929f36f2a957016d"
+    },
+    "knowledge-ops": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "skillPath": "skills/knowledge-ops/SKILL.md",
+      "computedHash": "70457ed3e5052b6b9152026d3c22b5c84a9a14a08a0de39f730b6845f195b070"
+    }
+  }
+}
