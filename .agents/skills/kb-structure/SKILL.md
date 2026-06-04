@@ -149,3 +149,74 @@ description: 个人知识库目录结构设计与管理 skill。当用户涉及�
 - **不要过早细化**：新板块初期内容放在一个目录，积累到 10+ 篇再分子目录
 - **捕获优先**：宁可先放 `收件箱/` 也不要因为归类犹豫而不记录
 - **目录名即标签**：命名要让"放进去"和"找出来"都不需要思考
+
+---
+
+## VitePress 文档站点
+
+知识库通过 VitePress 发布为静态网站，配置文件位于 `docs/.vitepress/config.ts`。
+
+### 站点结构
+
+```
+docs/
+└── .vitepress/
+    └── config.ts   # 站点配置（导航、侧边栏、srcDir 等）
+index.md            # 根目录首页（layout: home）
+```
+
+- `srcDir: '..'`：以仓库根目录作为内容源
+- `srcExclude`：排除 `docs/**`、`AGENTS.md`、`.codebuddy/**`、`.agents/**`、`node_modules/**`、`skills-lock.json`
+- 各顶级目录的 `README.md` 通过 `rewrites` 映射为 `index.md`（如 `孕育/README.md` → `孕育/index.md`）
+- 子目录概览页直接命名为 `index.md`，VitePress 自动识别
+
+### 新增文章时
+
+1. 创建 `.md` 文件
+2. 在 `config.ts` 对应的 `sidebar` 分组下追加一条：
+   ```ts
+   { text: '文章标题', link: '/顶级目录/子目录/文件名' }
+   ```
+   链接不含 `.md` 后缀
+
+### 新增子目录（分组）时
+
+1. 在对应目录下创建 `index.md`（子目录概览页）
+2. 在 `config.ts` 的 `sidebar` 中新增一个分组：
+   ```ts
+   {
+     text: '分组名',
+     collapsed: false,
+     items: [
+       { text: '文章标题', link: '/顶级目录/子目录/文件名' },
+     ],
+   }
+   ```
+
+### 新增顶级板块时
+
+1. 创建顶级目录，添加 `README.md`（板块概览）
+2. 在 `config.ts` 的 `rewrites` 中添加：
+   ```ts
+   '新板块/README.md': '新板块/index.md',
+   ```
+3. 在 `themeConfig.nav` 中添加导航项：
+   ```ts
+   { text: '新板块', link: '/新板块/' }
+   ```
+4. 在 `themeConfig.sidebar` 中添加该板块的完整侧边栏配置（键为 `'/新板块/'`）
+5. 在根目录 `index.md` 的 `features` 数组中添加首页卡片
+
+### 删除文章时
+
+1. 删除 `.md` 文件
+2. 从 `config.ts` 对应 `sidebar` 中移除该条目
+
+### 删除子目录时
+
+1. 删除目录及其所有文件
+2. 从 `config.ts` 的 `sidebar` 中移除整个分组
+
+### 重命名文件或目录时
+
+更新 `config.ts` 中所有引用该路径的 `link` 字段，保持与文件路径一致。
