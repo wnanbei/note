@@ -4,6 +4,7 @@ export default defineConfig({
   title: '我的知识库',
   description: '个人知识笔记',
   lang: 'zh-CN',
+  base: '/note/',
 
   // 以仓库根目录作为 Markdown 源
   srcDir: '..',
