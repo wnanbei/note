@@ -36,6 +36,7 @@ export default defineConfig({
           text: '孕育知识库',
           items: [
             { text: '概览', link: '/孕育/' },
+            { text: '生育政策与补贴', link: '/孕育/生育政策与补贴' },
           ],
         },
         {
