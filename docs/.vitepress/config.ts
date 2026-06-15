@@ -62,6 +62,7 @@ export default defineConfig({
             { text: '孕期症状', link: '/生育/孕期/孕期症状' },
             { text: '孕期注意事项', link: '/生育/孕期/孕期注意事项' },
             { text: '待产准备', link: '/生育/孕期/待产准备' },
+            { text: '备货与布置', link: '/生育/孕期/备货与布置' },
           ],
         },
         {
