@@ -6,9 +6,13 @@ hero:
   tagline: 个人笔记与知识整理
 
 features:
-  - title: 孕育
-    details: 备孕、孕期、分娩、月子、产后修复、婴儿期全阶段知识
-    link: /孕育/
+  - title: 生育
+    details: 备孕、孕期、分娩、月子、产后修复全阶段知识
+    link: /生育/
+    linkText: 进入查看
+  - title: 育儿
+    details: 婴儿期养育指南，喂养、护理、健康、早教与发育
+    link: /育儿/
     linkText: 进入查看
   - title: 青鳉
     details: 青鳉饲育、水质管理、繁殖、季节管理全套指南
