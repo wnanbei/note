@@ -38,13 +38,13 @@ export default defineConfig({
           text: '生育知识库',
           items: [
             { text: '概览', link: '/生育/' },
-            { text: '生育政策与补贴', link: '/生育/生育政策与补贴' },
           ],
         },
         {
           text: '备孕',
           collapsed: false,
           items: [
+            { text: '生育政策与补贴', link: '/生育/备孕/生育政策与补贴' },
             { text: '孕前检查', link: '/生育/备孕/孕前检查' },
             { text: '营养与饮食', link: '/生育/备孕/营养与饮食' },
             { text: '生活方式调整', link: '/生育/备孕/生活方式调整' },
