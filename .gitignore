@@ -1,3 +1,7 @@
 node_modules
 docs/.vitepress/cache
 docs/.vitepress/dist
+
+# 工具运行态（仅共享 skills/agents，不共享各工具的本地状态）
+.claude/settings.local.json
+.codebuddy/settings.local.json
