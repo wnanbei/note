@@ -1,0 +1,7 @@
+/* 文章内图片宽度控制 */
+.vp-doc img {
+  max-width: 100%;
+  width: 440px;
+  display: block;
+  margin: 0 auto;
+}
