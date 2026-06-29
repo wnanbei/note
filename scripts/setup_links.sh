@@ -18,6 +18,9 @@
 
 set -euo pipefail
 
+# Windows：强制使用原生 symlink（需管理员或开发者模式），否则 Git Bash 会降级为 copy
+export MSYS=winsymlinks:nativestrict
+
 cd "$(dirname "$0")/.."  # 切到项目根
 ROOT="$(pwd)"
 echo "project root: $ROOT"
