@@ -17,6 +17,7 @@ export default defineConfig({
   // 排除非内容目录和文件
   srcExclude: [
     'docs/**',
+    'data/**',
     'AGENTS.md',
     '.codebuddy/**',
     '.agents/**',
