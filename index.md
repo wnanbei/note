@@ -11,7 +11,7 @@ features:
     link: /备孕孕期/
     linkText: 进入查看
   - title: 分娩产后
-    details: 分娩流程、坐月子、产后护理与身心修复
+    details: 按时间轴覆盖足月待产、住院期间、月子期与产后至半岁全流程
     link: /分娩产后/
     linkText: 进入查看
   - title: 育儿

@@ -17,9 +17,10 @@ skills: kb-polish, kb-structure, knowledge-ops, reading-list-manager
 
 ## 写作规范
 
+- 完整写作哲学、信息载体映射与自检清单遵循 `docs/writing-guide.md`
 - 笔记内容使用**中文**，技术术语、文件名、frontmatter 键名使用英文
-- 标题层级：`#` 标题，`##` 章节，`###` 小节
-- 简洁准确，不添加冗余内容
+- 标题层级：`#` 标题，`##` 章节，`###` 小节（不跳级、不孤立、不以加粗代标题）
+- 坚持语义与表现分离、结论前置、载体匹配、克制强调与疏密有致
 - 新建笔记时使用 frontmatter：
   ```yaml
   ---
